@@ -1,30 +1,89 @@
 {
-  "id": "/roamly/",
+  "id": "./",
   "name": "ROAMLY — Discover Beyond",
   "short_name": "ROAMLY",
   "description": "Small-group tours, private escapes and handpicked hotels across 18 destinations.",
   "lang": "ar",
   "dir": "rtl",
-  "start_url": "/roamly/",
-  "scope": "/roamly/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "display_override": ["standalone", "minimal-ui"],
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
   "orientation": "portrait-primary",
   "background_color": "#0B2239",
   "theme_color": "#0B2239",
-  "categories": ["travel", "lifestyle", "shopping"],
+  "categories": [
+    "travel",
+    "lifestyle",
+    "shopping"
+  ],
   "icons": [
-    { "src": "/roamly/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "/roamly/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "/roamly/icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
-    { "src": "/roamly/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ],
   "screenshots": [
-    { "src": "/roamly/screenshots/mobile-home.jpg", "sizes": "390x844", "type": "image/jpeg", "form_factor": "narrow", "label": "ROAMLY home on mobile" },
-    { "src": "/roamly/screenshots/desktop-home.jpg", "sizes": "1280x900", "type": "image/jpeg", "form_factor": "wide", "label": "ROAMLY home on desktop" }
+    {
+      "src": "./screenshots/mobile-home.jpg",
+      "sizes": "390x844",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "ROAMLY home on mobile"
+    },
+    {
+      "src": "./screenshots/desktop-home.jpg",
+      "sizes": "1280x900",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "ROAMLY home on desktop"
+    }
   ],
   "shortcuts": [
-    { "name": "Tours", "short_name": "Tours", "url": "/roamly/tours", "icons": [{ "src": "/roamly/icons/icon-192.png", "sizes": "192x192" }] },
-    { "name": "My bookings", "short_name": "Bookings", "url": "/roamly/account", "icons": [{ "src": "/roamly/icons/icon-192.png", "sizes": "192x192" }] }
+    {
+      "name": "Tours",
+      "short_name": "Tours",
+      "url": "./tours",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "My bookings",
+      "short_name": "Bookings",
+      "url": "./account",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
   ]
 }
