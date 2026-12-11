@@ -192,10 +192,10 @@ export default function Checkout() {
                   <div className="mt-5 grid gap-4 sm:grid-cols-2">
                     <div><label className="label">{t.checkout.fullName}</label><input value={form.name} onChange={(e) => set("name", e.target.value)} className="input" />{errors.name && <p className="field-error">{errors.name}</p>}</div>
                     <div><label className="label">{t.checkout.email}</label><input type="email" value={form.email} onChange={(e) => set("email", e.target.value)} className="input" />{errors.email && <p className="field-error">{errors.email}</p>}</div>
-                    <div><label className="label">{t.checkout.phone}</label><input value={form.phone} onChange={(e) => set("phone", e.target.value)} className="input" placeholder="+971 50 000 0000" />{errors.phone && <p className="field-error">{errors.phone}</p>}</div>
+                    <div><label className="label">{t.checkout.phone}</label><input value={form.phone} onChange={(e) => set("phone", e.target.value)} className="input" placeholder="+66 80 000 0000" />{errors.phone && <p className="field-error">{errors.phone}</p>}</div>
                     <div><label className="label">{t.checkout.country}</label>
                       <select value={form.country} onChange={(e) => set("country", e.target.value)} className="input">
-                        {["UAE", "Saudi Arabia", "Qatar", "Lebanon", "Morocco", "France", "UK", "Egypt", "Germany", "Italy"].map((c) => <option key={c}>{c}</option>)}
+                        {["Thailand", "UAE", "Saudi Arabia", "Qatar", "Lebanon", "Morocco", "France", "UK", "Egypt", "Germany", "Italy"].map((c) => <option key={c}>{c}</option>)}
                       </select>
                     </div>
                     <div className="sm:col-span-2"><label className="label">{t.checkout.requests} <span className="font-normal normal-case text-slate-soft">({t.common.optional})</span></label>

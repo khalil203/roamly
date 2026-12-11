@@ -9,18 +9,14 @@ import { TourCard } from "../components/cards";
 
 const CATS = [
   { id: "adventure", image: "dest/krabi.webp" },
-  { id: "culture", image: "dest/kyoto.webp" },
-  { id: "food", image: "dest/lyon.webp" },
+  { id: "culture", image: "dest/chiang-mai.webp" },
+  { id: "food", image: "dest/bangkok.webp" },
   { id: "nature", image: "dest/chiang-mai.webp" },
-  { id: "luxury", image: "dest/maldives.webp" },
-  { id: "family", image: "dest/dubai.webp" },
-  { id: "romantic", image: "dest/paris.webp" },
-  { id: "heritage", image: "dest/istanbul.webp" },
-  { id: "island", image: "dest/phuket.webp" },
-  { id: "city", image: "dest/bangkok.webp" },
-  { id: "desert", image: "dest/alula.webp" },
-  { id: "water", image: "dest/nice.webp" }
-];
+  { id: "luxury", image: "dest/phuket.webp" },
+  { id: "family", image: "dest/phuket.webp" },
+  { id: "island", image: "dest/krabi.webp" },
+  { id: "city", image: "dest/bangkok.webp" }
+].filter((c) => tours.some((x) => x.category === c.id));
 
 export default function Experiences() {
   const { t } = useApp();
@@ -30,7 +26,7 @@ export default function Experiences() {
   return (
     <div>
       <PageHero eyebrow={t.experiencesPage.kicker} title={t.experiencesPage.title} sub={t.experiencesPage.subtitle}
-        image={img("dest/istanbul.webp")} crumbs={[{ label: t.nav.home, to: "/" }, { label: t.nav.experiences }]} />
+        image={img("dest/phuket.webp")} crumbs={[{ label: t.nav.home, to: "/" }, { label: t.nav.experiences }]} />
 
       <section className="container-x py-10 sm:py-12">
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">

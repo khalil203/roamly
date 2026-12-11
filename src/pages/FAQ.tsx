@@ -13,7 +13,7 @@ export default function FAQ() {
   return (
     <div>
       <PageHero eyebrow={t.faqPage.kicker} title={t.faqPage.title} sub={t.faqPage.subtitle}
-        image={`${import.meta.env.BASE_URL}images/dest/jeddah.webp`}
+        image={`${import.meta.env.BASE_URL}images/dest/phuket.webp`}
         crumbs={[{ label: t.nav.home, to: "/" }, { label: t.footer.faq }]} />
       <section className="container-x py-12 sm:py-16">
         <div className="mx-auto max-w-3xl">

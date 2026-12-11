@@ -6,32 +6,29 @@ import { destinations } from "../data/destinations";
 import { pick, PageHero, EmptyState } from "../components/ui";
 import { DestinationCard } from "../components/cards";
 
-const REGIONS = ["asia", "europe", "middle-east", "africa", "indian-ocean"] as const;
 const STYLES = ["culture", "beach", "luxury", "adventure", "family", "romantic", "food", "nature", "city", "heritage"] as const;
 
 export default function Destinations() {
   const { t, lang } = useApp();
   const [q, setQ] = useState("");
-  const [region, setRegion] = useState("");
   const [style, setStyle] = useState("");
   const [budget, setBudget] = useState("");
 
   const list = useMemo(() => {
     return destinations.filter((d) => {
       if (q && ![d.name.en, d.name.ar, d.name.fr, d.country.en].some((s) => s.toLowerCase().includes(q.toLowerCase()))) return false;
-      if (region && d.region !== region) return false;
       if (style && !d.style.includes(style)) return false;
       if (budget === "low" && d.priceFrom >= 800) return false;
       if (budget === "mid" && (d.priceFrom < 800 || d.priceFrom > 1200)) return false;
       if (budget === "high" && d.priceFrom <= 1200) return false;
       return true;
     });
-  }, [q, region, style, budget]);
+  }, [q, style, budget]);
 
   return (
     <div>
       <PageHero eyebrow={t.destinationsPage.kicker} title={t.destinationsPage.title} sub={t.destinationsPage.subtitle}
-        image={`${import.meta.env.BASE_URL}images/dest/amalfi.webp`}
+        image={`${import.meta.env.BASE_URL}images/dest/krabi.webp`}
         crumbs={[{ label: t.nav.home, to: "/" }, { label: t.nav.destinations }]}>
         <div className="mt-8 max-w-xl">
           <div className="flex items-center rounded-2xl bg-white p-1.5 shadow-soft">
@@ -44,15 +41,7 @@ export default function Destinations() {
 
       <div className="container-x py-10 sm:py-12">
         <div className="mb-8 flex flex-col gap-4 rounded-3xl border border-navy/8 bg-white p-4 sm:flex-row sm:items-center sm:justify-between">
-          <div className="flex flex-wrap gap-1.5">
-            <button type="button" onClick={() => setRegion("")} className={`chip ${!region ? "chip-active" : ""}`}>{t.destinationsPage.anyRegion}</button>
-            {REGIONS.map((r) => (
-              <button key={r} type="button" onClick={() => setRegion(region === r ? "" : r)} className={`chip ${region === r ? "chip-active" : ""}`}>
-                {(t.regions as Record<string, string>)[r]}
-              </button>
-            ))}
-          </div>
-          <div className="flex gap-2">
+          <div className="flex flex-wrap items-center gap-2">
             <select value={style} onChange={(e) => setStyle(e.target.value)} className="input !py-2 text-xs">
               <option value="">{t.destinationsPage.anyStyle}</option>
               {STYLES.map((s) => <option key={s} value={s}>{(t.styles as Record<string, string>)[s]}</option>)}
@@ -76,7 +65,7 @@ export default function Destinations() {
           </div>
         ) : (
           <EmptyState icon={<Compass size={24} />} title={t.common.noResults} text={t.destinationsPage.noResults}
-            action={<button type="button" className="btn-navy btn-sm" onClick={() => { setQ(""); setRegion(""); setStyle(""); setBudget(""); }}>{t.common.clear}</button>} />
+            action={<button type="button" className="btn-navy btn-sm" onClick={() => { setQ(""); setStyle(""); setBudget(""); }}>{t.common.clear}</button>} />
         )}
       </div>
 
@@ -93,8 +82,8 @@ export default function Destinations() {
             <div className="absolute inset-0 bg-grain opacity-20" />
             <div className="relative h-[260px] sm:h-[340px]">
               {destinations.map((d) => {
-                const x = ((d.coords[1] + 180) / 360) * 100;
-                const y = ((90 - d.coords[0]) / 180) * 100;
+                const x = 10 + ((d.coords[1] - 97) / 9) * 80;
+                const y = 14 + ((21 - d.coords[0]) / 16) * 72;
                 return (
                   <Link key={d.id} to={`/destinations/${d.id}`} title={pick(d.name, lang)}
                     className="group absolute -translate-x-1/2 -translate-y-1/2" style={{ left: `${x}%`, top: `${y}%` }}>

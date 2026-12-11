@@ -56,7 +56,7 @@ export default function Footer() {
           <div className="mt-6 space-y-2 text-[13px] text-white/60">
             <p className="flex items-center gap-2"><MapPin size={14} className="text-gold" /> {t.footer.address}</p>
             <p className="flex items-center gap-2"><Mail size={14} className="text-gold" /> hello@roamly.travel</p>
-            <p className="flex items-center gap-2"><Phone size={14} className="text-gold" /> +971 4 000 1234</p>
+            <p className="flex items-center gap-2"><Phone size={14} className="text-gold" /> +66 2 000 1234</p>
           </div>
           <div className="mt-6 flex gap-2">
             {[Camera, MessageCircle, Play].map((Icon, i) => (

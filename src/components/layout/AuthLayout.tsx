@@ -10,7 +10,7 @@ export default function AuthLayout({ title, subtitle, children }: { title: strin
     <section className="container-x py-8 sm:py-12">
       <div className="grid overflow-hidden rounded-[32px] border border-navy/8 bg-white shadow-soft lg:grid-cols-2">
         <div className="relative hidden min-h-[640px] lg:block">
-          <img src={img("dest/kyoto.webp")} alt="" className="absolute inset-0 h-full w-full object-cover" />
+          <img src={img("dest/chiang-mai.webp")} alt="" className="absolute inset-0 h-full w-full object-cover" />
           <div className="absolute inset-0 bg-gradient-to-t from-navy via-navy/50 to-navy/20" />
           <div className="relative flex h-full flex-col justify-between p-10 text-white">
             <Link to="/" className="flex items-center gap-2.5">
@@ -20,7 +20,7 @@ export default function AuthLayout({ title, subtitle, children }: { title: strin
             <div>
               <span className="mb-4 inline-flex h-10 w-10 items-center justify-center rounded-full bg-gold text-navy"><Sparkles size={18} /></span>
               <p className="text-balance text-2xl font-bold leading-snug">“{(t.reviewQuotes as Record<string, string>).q5}”</p>
-              <p className="mt-3 text-xs font-semibold text-white/50">Sarah B. · Morocco</p>
+              <p className="mt-3 text-xs font-semibold text-white/50">Sarah B. · Thailand</p>
               <div className="mt-8 flex items-center gap-2 text-[11px] font-semibold text-white/50">
                 <ShieldCheck size={14} className="text-gold" /> {t.common.demoNotice}
               </div>

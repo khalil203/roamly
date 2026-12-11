@@ -16,12 +16,12 @@ export default function About() {
   return (
     <div>
       <PageHero eyebrow={t.aboutPage.kicker} title={t.aboutPage.title} sub={t.aboutPage.subtitle}
-        image={img("dest/nice.webp")} crumbs={[{ label: t.nav.home, to: "/" }, { label: t.nav.about }]} />
+        image={img("dest/krabi.webp")} crumbs={[{ label: t.nav.home, to: "/" }, { label: t.nav.about }]} />
 
       <section className="container-x py-12 sm:py-16">
         <div className="grid items-center gap-10 lg:grid-cols-2">
           <div className="relative">
-            <img src={img("dest/marrakech.webp")} alt="" className="aspect-[4/3] w-full rounded-3xl object-cover" />
+            <img src={img("dest/chiang-mai.webp")} alt="" className="aspect-[4/3] w-full rounded-3xl object-cover" />
             <div className="absolute -bottom-5 end-5 rounded-2xl bg-gold px-5 py-4 shadow-soft">
               <p className="text-2xl font-extrabold text-navy">2019</p>
               <p className="text-[10px] font-bold uppercase tracking-wide text-navy/60">{t.aboutPage.storyTitle}</p>
@@ -47,7 +47,7 @@ export default function About() {
             {[
               { v: "12,400+", l: t.aboutPage.statTravellers },
               { v: "42", l: t.aboutPage.statGuides },
-              { v: "18", l: t.aboutPage.statDestinations },
+              { v: "4", l: t.aboutPage.statDestinations },
               { v: "94%", l: t.aboutPage.statRepeat }
             ].map((s) => (
               <div key={s.l} className="rounded-3xl bg-ivory p-6 text-center">

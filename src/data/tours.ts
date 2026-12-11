@@ -238,7 +238,7 @@ const SPECS: [string, TourCategory, number, number, "group" | "private", Tour["b
   ["istanbul", "food", 1, 140, "group", "bestseller"]
 ];
 
-export const tours: Tour[] = SPECS.map(([destId, category, days, price, groupType, badge, oldPrice], i) => {
+const allTours: Tour[] = SPECS.filter(([destId]) => destinations.some((d) => d.id === destId)).map(([destId, category, days, price, groupType, badge, oldPrice], i) => {
   const d = destinations.find((x) => x.id === destId)!;
   const meta = CATEGORY_META[category];
   const title: Loc = {
@@ -263,13 +263,14 @@ export const tours: Tour[] = SPECS.map(([destId, category, days, price, groupTyp
     capacity: groupType === "private" ? 8 : 14,
     groupType,
     languages: LANGS[d.country.en.toLowerCase()] || ["en", "ar", "fr"],
-    featured: [0, 1, 3, 10, 15, 20, 22, 24, 28].includes(i),
+    featured: [0, 1, 3, 4, 6, 8].includes(i),
     badge,
     published: true,
     createdAt: new Date(2026, 0, 4 + i * 3).toISOString()
   };
 });
 
+export const tours = allTours.filter((t) => destinations.some((d) => d.id === t.destinationId));
 export const tourBySlug = (slug: string) => tours.find((t) => t.slug === slug);
 
 export function tourTitle(t: Tour, lang: "ar" | "fr" | "en") {

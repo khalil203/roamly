@@ -41,7 +41,7 @@ export default function Hotels() {
   return (
     <div>
       <PageHero eyebrow={t.hotelsPage.kicker} title={t.hotelsPage.title} sub={t.hotelsPage.subtitle}
-        image={`${import.meta.env.BASE_URL}images/hotels/soneva-jani.webp`}
+        image={`${import.meta.env.BASE_URL}images/hotels/sri-panwa.webp`}
         crumbs={[{ label: t.nav.home, to: "/" }, { label: t.nav.hotels }]}>
         <div className="mt-8 max-w-xl">
           <div className="flex items-center rounded-2xl bg-white p-1.5 shadow-soft">

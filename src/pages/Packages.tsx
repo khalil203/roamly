@@ -6,7 +6,7 @@ import { packageTitleLoc } from "../data/misc";
 import { pick, PageHero, EmptyState } from "../components/ui";
 import { PackageCard } from "../components/cards";
 
-const THEMES = ["essence", "luxury", "romance", "adventure", "culture", "honeymoon", "desert", "heritage"] as const;
+const THEMES = Array.from(new Set(packages.map((p) => p.theme)));
 
 export default function Packages() {
   const { t, lang } = useApp();
@@ -16,7 +16,7 @@ export default function Packages() {
   return (
     <div>
       <PageHero eyebrow={t.packagesPage.kicker} title={t.packagesPage.title} sub={t.packagesPage.subtitle}
-        image={`${import.meta.env.BASE_URL}images/dest/maldives.webp`}
+        image={`${import.meta.env.BASE_URL}images/dest/phuket.webp`}
         crumbs={[{ label: t.nav.home, to: "/" }, { label: t.nav.packages }]}>
         <div className="mt-7 flex flex-wrap gap-4 text-xs font-semibold text-white/75">
           <span className="inline-flex items-center gap-2"><Sparkles size={15} className="text-gold" /> {t.packagesPage.transfers}</span>

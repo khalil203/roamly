@@ -126,7 +126,7 @@ export default function Tours() {
   return (
     <div>
       <PageHero eyebrow={t.toursPage.kicker} title={t.toursPage.title} sub={t.toursPage.subtitle}
-        image={`${import.meta.env.BASE_URL}images/dest/kyoto.webp`}
+        image={`${import.meta.env.BASE_URL}images/dest/chiang-mai.webp`}
         crumbs={[{ label: t.nav.home, to: "/" }, { label: t.nav.tours }]}>
         <div className="mt-8 max-w-xl">
           <div className="flex items-center rounded-2xl bg-white p-1.5 shadow-soft">

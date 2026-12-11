@@ -119,7 +119,7 @@ export default function Home() {
       <section className="border-b border-navy/8 bg-white">
         <div className="container-x grid grid-cols-2 gap-6 py-8 sm:grid-cols-4 sm:py-10">
           {[
-            { v: "18", l: t.home.statsDestinations },
+            { v: "4", l: t.home.statsDestinations },
             { v: "12k+", l: t.home.statsTravellers },
             { v: "4.9", l: t.home.statsRating, star: true },
             { v: "24/7", l: t.home.statsSupport }
@@ -166,9 +166,9 @@ export default function Home() {
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {[
               { cat: "adventure", title: t.home.adventureTitle, text: t.home.adventureText, image: "dest/krabi.webp", icon: Compass },
-              { cat: "culture", title: t.home.culturalTitle, text: t.home.culturalText, image: "dest/kyoto.webp", icon: Sparkles },
-              { cat: "luxury", title: t.home.luxuryTitle, text: t.home.luxuryText, image: "dest/maldives.webp", icon: Star },
-              { cat: "food", title: t.home.foodTitle, text: t.home.foodText, image: "dest/lyon.webp", icon: Leaf }
+              { cat: "culture", title: t.home.culturalTitle, text: t.home.culturalText, image: "dest/chiang-mai.webp", icon: Sparkles },
+              { cat: "luxury", title: t.home.luxuryTitle, text: t.home.luxuryText, image: "dest/phuket.webp", icon: Star },
+              { cat: "food", title: t.home.foodTitle, text: t.home.foodText, image: "dest/bangkok.webp", icon: Leaf }
             ].map((c) => (
               <Link key={c.cat} to={`/tours?cat=${c.cat}`} className="group relative overflow-hidden rounded-3xl">
                 <div className="aspect-[4/5]">
@@ -214,7 +214,7 @@ export default function Home() {
       {show("offers") && (
         <section className="container-x pb-4">
           <div className="relative overflow-hidden rounded-[32px] bg-navy">
-            <img src={img("dest/maldives.webp")} alt="" className="absolute inset-0 h-full w-full object-cover opacity-45" />
+            <img src={img("dest/phuket.webp")} alt="" className="absolute inset-0 h-full w-full object-cover opacity-45" />
             <div className="absolute inset-0 bg-gradient-to-r from-navy via-navy/85 to-navy/20 rtl:bg-gradient-to-l" />
             <div className="relative grid gap-6 p-8 sm:p-12 lg:grid-cols-[1.3fr_1fr] lg:items-center lg:p-16">
               <div>
@@ -222,7 +222,7 @@ export default function Home() {
                 <h2 className="text-balance text-3xl font-bold leading-tight text-white sm:text-4xl">{t.home.offersTitle}</h2>
                 <p className="mt-3 max-w-md text-sm leading-7 text-white/65">{t.home.offersSub}</p>
                 <div className="mt-6 flex flex-wrap items-center gap-4">
-                  <Link to="/packages/maldives-honeymoon" className="btn-gold">{t.home.claimOffer} <ArrowRight size={15} className="rtl:rotate-180" /></Link>
+                  <Link to="/packages/thailand-essence" className="btn-gold">{t.home.claimOffer} <ArrowRight size={15} className="rtl:rotate-180" /></Link>
                   <span className="inline-flex items-center gap-2 text-xs font-semibold text-white/60">
                     <span className="h-2 w-2 rounded-full bg-gold pulse-dot" /> {t.home.offerEnds}
                   </span>

@@ -1,7 +1,8 @@
 import type { Hotel } from "../types";
 import { L, img } from "./helpers";
+import { destinations } from "./destinations";
 
-export const hotels: Hotel[] = [
+const allHotels: Hotel[] = [
   {
     id: "mandarin-bangkok", slug: "mandarin-oriental-bangkok", name: L("Mandarin Oriental Bangkok", "ماندارين أورينتال بانكوك", "Mandarin Oriental Bangkok"),
     destinationId: "bangkok", type: "luxury", stars: 5, guestRating: 9.4, reviews: 1820, price: 420,
@@ -76,4 +77,5 @@ export const hotels: Hotel[] = [
   }
 ];
 
+export const hotels = allHotels.filter((h) => destinations.some((d) => d.id === h.destinationId));
 export const hotelBySlug = (slug: string) => hotels.find((h) => h.slug === slug);

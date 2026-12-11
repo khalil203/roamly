@@ -6,7 +6,9 @@ import type { Credit } from "../types";
 
 export default function Credits() {
   const { t } = useApp();
-  const credits = creditsData as Credit[];
+  const credits = (creditsData as Credit[]).filter((c) =>
+    ["bangkok", "phuket", "krabi", "chiang-mai", "hero"].includes(c.slug)
+  );
   return (
     <div>
       <PageHero eyebrow={t.footer.credits} title={t.legal.creditsTitle} sub={t.legal.creditsIntro}

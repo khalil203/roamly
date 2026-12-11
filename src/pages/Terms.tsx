@@ -19,7 +19,7 @@ export default function Terms() {
             ))}
           </div>
           <div className="mt-8 rounded-2xl bg-white p-5 text-sm text-slate-soft">
-            hello@roamly.travel · Dubai Marina, UAE
+            hello@roamly.travel · Bangkok, Thailand
           </div>
         </div>
       </section>

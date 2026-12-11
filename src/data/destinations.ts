@@ -1,7 +1,7 @@
 import type { Destination } from "../types";
 import { L, img } from "./helpers";
 
-export const destinations: Destination[] = [
+const allDestinations: Destination[] = [
   {
     id: "bangkok", name: L("Bangkok", "بانكوك", "Bangkok"), country: L("Thailand", "تايلاند", "Thaïlande"),
     region: "asia", style: ["culture", "food", "city"],
@@ -256,4 +256,5 @@ export const destinations: Destination[] = [
   }
 ];
 
+export const destinations = allDestinations.filter((d) => d.country.en === "Thailand");
 export const destinationById = (id: string) => destinations.find((d) => d.id === id);

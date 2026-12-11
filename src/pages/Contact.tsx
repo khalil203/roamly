@@ -27,7 +27,7 @@ export default function Contact() {
   return (
     <div>
       <PageHero eyebrow={t.contactPage.kicker} title={t.contactPage.title} sub={t.contactPage.subtitle}
-        image={`${import.meta.env.BASE_URL}images/dest/dubai.webp`}
+        image={`${import.meta.env.BASE_URL}images/dest/bangkok.webp`}
         crumbs={[{ label: t.nav.home, to: "/" }, { label: t.nav.contact }]} />
 
       <section className="container-x py-12 sm:py-16">
@@ -89,8 +89,8 @@ export default function Contact() {
             </div>
             <div className="card p-6">
               <h3 className="flex items-center gap-2 text-base font-bold text-navy"><Phone size={17} className="text-gold-3" /> {t.contactPage.callTitle}</h3>
-              <p className="mt-2 text-[13px] font-semibold text-slate-soft">+971 4 000 1234</p>
-              <p className="mt-1 flex items-center gap-2 text-[13px] text-slate-soft"><MessageCircle size={14} className="text-emerald-600" /> WhatsApp: +971 50 000 1111</p>
+              <p className="mt-2 text-[13px] font-semibold text-slate-soft">+66 2 000 1234</p>
+              <p className="mt-1 flex items-center gap-2 text-[13px] text-slate-soft"><MessageCircle size={14} className="text-emerald-600" /> WhatsApp: +66 80 000 1111</p>
             </div>
             <div className="card p-6">
               <h3 className="flex items-center gap-2 text-base font-bold text-navy"><Mail size={17} className="text-gold-3" /> {t.contactPage.emailTitle}</h3>

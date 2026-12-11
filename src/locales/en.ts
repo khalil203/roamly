@@ -21,7 +21,7 @@ export const en = {
   },
   home: {
     eyebrow: "Travel · Explore · Experience",
-    titleA: "Discover the", titleB: "World Beyond", subtitle: "Unforgettable journeys and extraordinary experiences in the world’s most beautiful destinations.",
+    titleA: "Thailand,", titleB: "Beyond the Postcard", subtitle: "Four regions, ten curated journeys and the small details that make a Thailand trip unforgettable — from Bangkok mornings to Andaman sunsets.",
     searchTours: "Tours", searchHotels: "Hotels", searchPackages: "Packages", where: "Where to?", anyDestination: "Any destination",
     when: "When?", guests: "Guests", category: "Experience", anyCategory: "Any experience", searchCta: "Search",
     freeCancel: "Free cancellation", localGuides: "Local guides", noHidden: "No hidden fees",
@@ -47,7 +47,7 @@ export const en = {
     planTrip: "Plan my trip"
   },
   toursPage: {
-    kicker: "Curated experiences", title: "Find your next story", subtitle: "Small-group and private journeys across 18 destinations — filtered for how you actually like to travel.",
+    kicker: "Curated experiences", title: "Find your next story", subtitle: "Small-group and private journeys across Thailand — filtered for how you actually like to travel.",
     searchPlaceholder: "Search tours, cities, experiences…", destination: "Destination", anyDestination: "All destinations",
     priceRange: "Budget", anyBudget: "Any budget", under1000: "Under $1,000", mid: "$1,000 – $2,000", over2000: "$2,000+",
     duration: "Duration", anyDuration: "Any duration", short: "1–3 days", medium: "4–6 days", long: "7+ days",
@@ -77,15 +77,15 @@ export const en = {
     fromPrice: "From {price}", badgePrivate: "Private tour", availability: "Available dates", nextDates: "Next departures"
   },
   destinationsPage: {
-    kicker: "The world, edited", title: "Destinations we know by heart", subtitle: "Eighteen places we return to, with the timing, neighbourhoods and small details that make a trip work.",
+    kicker: "Thailand, edited", title: "Destinations we know by heart", subtitle: "Four regions we return to — from Bangkok’s temples to the Andaman islands — with the timing, neighbourhoods and small details that make a trip work.",
     searchPlaceholder: "Search destinations…", region: "Region", anyRegion: "All regions", style: "Travel style", anyStyle: "Any style",
-    budget: "Budget", anyBudget: "Any budget", season: "Best season", anySeason: "Any season", mapTitle: "Explore the map", mapHint: "Tap a pin to meet the destination.",
+    budget: "Budget", anyBudget: "Any budget", season: "Best season", anySeason: "Any season", mapTitle: "Explore Thailand", mapHint: "Tap a pin to meet the destination.",
     destinations: "{n} destinations", bestTime: "Best time to visit", activities: "Popular activities", attractions: "Don’t miss",
     toursIn: "Tours in {dest}", hotelsIn: "Hotels in {dest}", avgPrice: "Average tour price", viewDest: "Explore {dest}",
     spring: "Spring", summer: "Summer", autumn: "Autumn", winter: "Winter", allYear: "Year-round", noResults: "No destinations match those filters."
   },
   hotelsPage: {
-    kicker: "Stays with character", title: "Hotels & resorts", subtitle: "From city institutions to quiet desert camps — all personally checked, all with breakfast worth waking for.",
+    kicker: "Stays with character", title: "Hotels & resorts", subtitle: "From Bangkok institutions to Andaman beach resorts — all personally checked, all with breakfast worth waking for.",
     searchPlaceholder: "Search hotels…", type: "Property type", anyType: "All properties", stars: "Star rating", anyStars: "Any rating",
     luxury: "Luxury", resort: "Resort", boutique: "Boutique", budget: "Budget", beach: "Beach resort", family: "Family",
     guestRating: "Guest rating", perNight: "per night", amenities: "Amenities", rooms: "Rooms", roomDeluxe: "Deluxe room", roomSuite: "Suite", roomVilla: "Villa", roomFamily: "Family room",
@@ -109,10 +109,10 @@ export const en = {
   aboutPage: {
     kicker: "Our story", title: "Travel, with the volume turned down", subtitle: "ROAMLY was built by people who kept planning the same trip for friends — and eventually stopped pretending it was a hobby.",
     storyTitle: "Designed in the quiet season", p1: "We started in 2019 with one rule: only recommend what we would book for our own families. That meant fewer hotels, slower itineraries and guides who were paid properly.",
-    p2: "Today we work with 42 local guides across 18 destinations. We still test every trip in person, still read every review, and still believe the best moment of a journey is usually unplanned.",
+    p2: "Today we work with 42 local guides across Thailand. We still test every trip in person, still read every review, and still believe the best moment of a journey is usually unplanned.",
     valuesTitle: "What we stand for", value1: "Honest recommendations", value1Text: "If a place is overrated, we say so — even when it would be easier to sell.", value2: "Local money, local voices", value2Text: "Family-run hotels, neighbourhood restaurants and guides from the destination.", value3: "Room to wander", value3Text: "We schedule the essentials and leave the rest open. The best discoveries are yours.", value4: "Travel that gives back", value4Text: "No animal rides, no plastic water bottles, and a share of every booking goes to local conservation.",
     statsTitle: "ROAMLY in numbers", statTravellers: " travellers hosted", statGuides: "local guides", statDestinations: "destinations", statRepeat: "% would travel with us again",
-    teamTitle: "The people behind the journeys", team1: "Founder & trip designer", team2: "Head of destinations", team3: "Customer care lead", team4: "Local guide, Kyoto", teamNote: "A small team in Dubai, with colleagues across every destination we sell.",
+    teamTitle: "The people behind the journeys", team1: "Founder & trip designer", team2: "Head of destinations", team3: "Customer care lead", team4: "Local guide, Chiang Mai", teamNote: "A small team in Bangkok, with colleagues across every region of Thailand we sell.",
     ctaTitle: "Come see what we mean", ctaText: "Start with a destination, a date, or simply a feeling. We’ll take it from there."
   },
   contactPage: {
@@ -120,8 +120,8 @@ export const en = {
     formTitle: "Send us a message", name: "Full name", email: "Email address", subject: "Subject", message: "Your message", send: "Send message",
     subjectTrip: "Question about a trip", subjectGroup: "Group booking", subjectCustom: "Custom itinerary", subjectPress: "Press & partnerships", subjectOther: "Something else",
     successTitle: "Message received", successText: "Thank you — we’ll be in touch within one working day. In the meantime, the tours page is always open.",
-    office: "Dubai office", hours: "Sunday – Thursday, 9:00 – 18:00 GST", callTitle: "Call or WhatsApp", emailTitle: "Email us", response: "Average reply time: 4 hours",
-    addressLine: "Level 24, Marina Plaza, Dubai Marina, UAE", mapTitle: "Find us", mapText: "Five minutes from DMCC Metro, with very good coffee downstairs.",
+    office: "Bangkok office", hours: "Monday – Friday, 9:00 – 18:00 ICT", callTitle: "Call or WhatsApp", emailTitle: "Email us", response: "Average reply time: 4 hours",
+    addressLine: "Sukhumvit Soi 24, Bangkok, Thailand", mapTitle: "Find us", mapText: "Two minutes from BTS Phrom Phong, with very good coffee downstairs.",
     faqLink: "Looking for quick answers? Read the FAQ"
   },
   faqPage: {
@@ -130,7 +130,7 @@ export const en = {
     q2: "Are the prices per person?", a2: "Tour and package prices are per adult, in the currency shown. Children aged 2–11 travel at 70% of the adult price; infants under 2 travel free.",
     q3: "What is your cancellation policy?", a3: "Free cancellation up to 48 hours before departure. Within 48 hours, 50% is retained. Some private experiences have stricter terms, shown on the tour page.",
     q4: "Do you offer private tours?", a4: "Yes — most journeys can be made private for a supplement. Use the “Private” filter on the tours page or ask us for a quote.",
-    q5: "Which languages are tours offered in?", a5: "English, Arabic and French are standard, with local languages such as Thai, Japanese, Italian and Turkish on selected tours. Filter by guide language.",
+    q5: "Which languages are tours offered in?", a5: "English, Arabic and French are standard, with Thai guides available on selected tours. Filter by guide language.",
     q6: "Is my payment secure?", a6: "This is a demonstration platform, so no real payment is processed. In production, payments run through a PCI-compliant provider and card details never touch our servers.",
     q7: "Can you accommodate dietary needs?", a7: "Almost always. Tell us at checkout or by email — vegetarian, vegan, gluten-free and nut allergies are routine for our food guides.",
     q8: "Do you book flights?", a8: "We do not sell flights, but packages include airport transfers and we are happy to advise on routes and timing.",
@@ -236,11 +236,11 @@ export const en = {
     nav: "Admin navigation", welcome: "Welcome, {name}", refresh: "Refresh data", exportDone: "CSV downloaded.", settingsSaved: "Settings saved."
   },
   footer: {
-    about: "Small-group journeys and private escapes across 18 destinations, designed by people who live there.",
+    about: "Small-group journeys and private escapes across Thailand, designed by people who live there.",
     explore: "Explore", company: "Company", support: "Support", newsletter: "Travel notes", rights: "All rights reserved.",
     terms: "Terms & conditions", privacy: "Privacy policy", credits: "Photo credits", faq: "FAQ", contact: "Contact", aboutUs: "About us", careers: "Careers (demo)",
-    paymentNote: "Demo platform · No real payments are processed", madeWith: "Designed with care in Dubai", follow: "Follow",
-    address: "Dubai Marina, UAE", hours: "Sun–Thu, 9:00–18:00 GST", language: "Language", currency: "Currency"
+    paymentNote: "Demo platform · No real payments are processed", madeWith: "Designed with care in Bangkok", follow: "Follow",
+    address: "Bangkok, Thailand", hours: "Mon–Fri, 9:00–18:00 ICT", language: "Language", currency: "Currency"
   },
   legal: {
     termsTitle: "Terms & conditions", termsUpdated: "Last updated: 1 December 2026",
@@ -281,7 +281,7 @@ export const en = {
   amenities: { spa: "Spa", pool: "Pool", wifi: "Free Wi-Fi", breakfast: "Breakfast", gym: "Gym", bar: "Bar", airport: "Airport transfer", butler: "Butler service", restaurant: "Restaurant", desert: "Desert views", wellness: "Wellness", onsen: "Onsen", garden: "Garden", diving: "Diving centre", ski: "Ski access", fireplace: "Fireplace", rooftop: "Rooftop", hammam: "Hammam", boats: "Boat service", beach: "Beach access", family: "Family friendly" },
   styles: { culture: "Culture", beach: "Beach", luxury: "Luxury", adventure: "Adventure", family: "Family", romantic: "Romantic", food: "Food", nature: "Nature", city: "City", heritage: "Heritage" },
   regions: { all: "All regions", asia: "Asia", europe: "Europe", "middle-east": "Middle East", africa: "Africa", "indian-ocean": "Indian Ocean" },
-  themes: { essence: "Essence", luxury: "Luxury Escape", romance: "Romance", adventure: "Adventure", culture: "Cultural Discovery", honeymoon: "Honeymoon", desert: "Desert Journey", heritage: "Heritage Journey" },
+  themes: { essence: "Essence", luxury: "Luxury Escape", romance: "Romance", adventure: "Adventure", culture: "Cultural Discovery", honeymoon: "Honeymoon", island: "Island Escape", desert: "Desert Journey", heritage: "Heritage Journey" },
   languages: { en: "English", ar: "Arabic", fr: "French", th: "Thai", ja: "Japanese", de: "German", it: "Italian", tr: "Turkish" },
   status: { pending: "Pending", awaiting: "Awaiting payment", confirmed: "Confirmed", cancelled: "Cancelled", completed: "Completed", refunded: "Refunded" },
   roomTypes: { deluxe: "Deluxe room", suite: "Suite", villa: "Villa", family: "Family room" },

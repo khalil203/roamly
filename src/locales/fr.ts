@@ -23,7 +23,7 @@ export const fr: Dict = {
   },
   home: {
     eyebrow: "Voyager · Explorer · Vivre",
-    titleA: "Découvrez le monde", titleB: "autrement", subtitle: "Des circuits exceptionnels et des expériences inoubliables dans les plus belles destinations du monde.",
+    titleA: "La Thaïlande,", titleB: "au-delà des cartes postales", subtitle: "Quatre régions, dix circuits choisis et les petits détails qui rendent un voyage en Thaïlande inoubliable — des matins de Bangkok aux couchers de soleil d’Andaman.",
     searchTours: "Circuits", searchHotels: "Hôtels", searchPackages: "Forfaits", where: "Où allez-vous ?", anyDestination: "Toutes les destinations",
     when: "Quand ?", guests: "Voyageurs", category: "Expérience", anyCategory: "Toutes les expériences", searchCta: "Rechercher",
     freeCancel: "Annulation gratuite", localGuides: "Guides locaux", noHidden: "Sans frais cachés",
@@ -49,7 +49,7 @@ export const fr: Dict = {
     planTrip: "Planifier mon voyage"
   },
   toursPage: {
-    kicker: "Expériences choisies", title: "Trouvez votre prochaine histoire", subtitle: "Circuits en petit groupe et privés dans 18 destinations — filtrés selon votre vraie façon de voyager.",
+    kicker: "Expériences choisies", title: "Trouvez votre prochaine histoire", subtitle: "Circuits en petit groupe et privés en Thaïlande — filtrés selon votre vraie façon de voyager.",
     searchPlaceholder: "Chercher un circuit, une ville, une expérience…", destination: "Destination", anyDestination: "Toutes les destinations",
     priceRange: "Budget", anyBudget: "Tout budget", under1000: "Moins de 1 000 $", mid: "1 000 – 2 000 $", over2000: "Plus de 2 000 $",
     duration: "Durée", anyDuration: "Toutes durées", short: "1–3 jours", medium: "4–6 jours", long: "7+ jours",
@@ -80,15 +80,15 @@ export const fr: Dict = {
     fromPrice: "Dès {price}", badgePrivate: "Circuit privé", availability: "Dates disponibles", nextDates: "Prochains départs"
   },
   destinationsPage: {
-    kicker: "Le monde, avec soin", title: "Des destinations que nous connaissons par cœur", subtitle: "Dix-huit lieux où nous revenons, avec le bon timing, les bons quartiers et les petits détails qui font un voyage.",
+    kicker: "La Thaïlande, avec soin", title: "Des destinations que nous connaissons par cœur", subtitle: "Quatre régions où nous revenons — des temples de Bangkok aux îles Andaman — avec le bon timing, les bons quartiers et les petits détails qui font un voyage.",
     searchPlaceholder: "Chercher une destination…", region: "Région", anyRegion: "Toutes régions", style: "Style de voyage", anyStyle: "Tous styles",
-    budget: "Budget", anyBudget: "Tout budget", season: "Meilleure saison", anySeason: "Toutes saisons", mapTitle: "Explorer la carte", mapHint: "Touchez une épingle pour découvrir la destination.",
+    budget: "Budget", anyBudget: "Tout budget", season: "Meilleure saison", anySeason: "Toutes saisons", mapTitle: "Explorer la Thaïlande", mapHint: "Touchez une épingle pour découvrir la destination.",
     destinations: "{n} destinations", bestTime: "Meilleure période", activities: "Activités populaires", attractions: "À ne pas manquer",
     toursIn: "Circuits à {dest}", hotelsIn: "Hôtels à {dest}", avgPrice: "Prix moyen du circuit", viewDest: "Explorer {dest}",
     spring: "Printemps", summer: "Été", autumn: "Automne", winter: "Hiver", allYear: "Toute l'année", noResults: "Aucune destination ne correspond."
   },
   hotelsPage: {
-    kicker: "Adresses avec âme", title: "Hôtels et resorts", subtitle: "Des institutions urbaines aux camps de dunes tranquilles — tous choisis à la main, tous avec un petit-déjeuner qui mérite le réveil.",
+    kicker: "Adresses avec âme", title: "Hôtels et resorts", subtitle: "Des institutions de Bangkok aux resorts de la mer d’Andaman — tous choisis à la main, tous avec un petit-déjeuner qui mérite le réveil.",
     searchPlaceholder: "Chercher un hôtel…", type: "Type de bien", anyType: "Tous les biens", stars: "Étoiles", anyStars: "Toutes catégories",
     luxury: "Luxe", resort: "Resort", boutique: "Boutique", budget: "Économique", beach: "Resort de plage", family: "Familial",
     guestRating: "Note des clients", perNight: "par nuit", amenities: "Équipements", rooms: "Chambres", roomDeluxe: "Chambre Deluxe", roomSuite: "Suite", roomVilla: "Villa", roomFamily: "Chambre familiale",
@@ -112,10 +112,10 @@ export const fr: Dict = {
   aboutPage: {
     kicker: "Notre histoire", title: "Le voyage, sans le bruit", subtitle: "ROAMLY a été fondé par des gens qui planifiaient le voyage de leurs amis — puis ont arrêté de prétendre que c'était un hobby.",
     storyTitle: "Conçu en basse saison", p1: "Nous avons commencé en 2019 avec une règle : ne recommander que ce que nous réserverions à notre famille. Cela signifie moins d'hôtels, des itinéraires plus lents et des guides payés correctement.",
-    p2: "Aujourd'hui, nous travaillons avec 42 guides locaux dans 18 destinations. Nous testons encore chaque circuit nous-mêmes, lisons chaque avis et croyons que le plus beau moment d'un voyage est souvent celui qui n'était pas prévu.",
+    p2: "Aujourd'hui, nous travaillons avec 42 guides locaux en Thaïlande. Nous testons encore chaque circuit nous-mêmes, lisons chaque avis et croyons que le plus beau moment d'un voyage est souvent celui qui n'était pas prévu.",
     valuesTitle: "Ce en quoi nous croyons", value1: "Des recommandations honnêtes", value1Text: "Si un lieu est surestimé, nous le disons — même si le vendre serait plus facile.", value2: "Argent local, voix locales", value2Text: "Hôtels familiaux, restaurants de quartier et guides du cru.", value3: "De la place pour flâner", value3Text: "Nous planifions l'essentiel et laissons le reste ouvert. Les plus belles découvertes sont les vôtres.", value4: "Un voyage qui redonne", value4Text: "Pas de balades à dos d'animal, pas de bouteilles plastique, et une part de chaque réservation soutient la conservation locale.",
     statsTitle: "ROAMLY en chiffres", statTravellers: "voyageurs accueillis", statGuides: "guides locaux", statDestinations: "destinations", statRepeat: "% repartent avec nous",
-    teamTitle: "Derrière les voyages", team1: "Fondatrice et designer de voyages", team2: "Responsable destinations", team3: "Responsable expérience client", team4: "Guide locale, Kyoto", teamNote: "Une petite équipe à Dubaï, et des collègues dans chaque destination que nous vendons.",
+    teamTitle: "Derrière les voyages", team1: "Fondatrice et designer de voyages", team2: "Responsable destinations", team3: "Responsable expérience client", team4: "Guide locale, Chiang Mai", teamNote: "Une petite équipe à Bangkok, et des collègues dans chaque région de Thaïlande que nous vendons.",
     ctaTitle: "Venez voir ce que nous voulons dire", ctaText: "Commencez par une destination, une date ou juste une envie. On fait le reste."
   },
   contactPage: {
@@ -123,8 +123,8 @@ export const fr: Dict = {
     formTitle: "Envoyez-nous un message", name: "Nom complet", email: "E-mail", subject: "Sujet", message: "Votre message", send: "Envoyer le message",
     subjectTrip: "Question sur un circuit", subjectGroup: "Réservation de groupe", subjectCustom: "Itinéraire sur mesure", subjectPress: "Presse et partenariats", subjectOther: "Autre chose",
     successTitle: "Message reçu", successText: "Merci — nous revenons vers vous sous un jour ouvré. En attendant, la page des circuits est toujours ouverte.",
-    office: "Bureau de Dubaï", hours: "Dim. – jeu., 9 h – 18 h (GST)", callTitle: "Appeler ou WhatsApp", emailTitle: "Nous écrire", response: "Réponse moyenne : 4 heures",
-    addressLine: "24e étage, Marina Plaza, Dubai Marina, EAU", mapTitle: "Nous trouver", mapText: "À cinq minutes du métro DMCC, avec un bon café en bas.",
+    office: "Bureau de Bangkok", hours: "Lun. – ven., 9 h – 18 h (ICT)", callTitle: "Appeler ou WhatsApp", emailTitle: "Nous écrire", response: "Réponse moyenne : 4 heures",
+    addressLine: "Sukhumvit Soi 24, Bangkok, Thaïlande", mapTitle: "Nous trouver", mapText: "À deux minutes du BTS Phrom Phong, avec un bon café en bas.",
     faqLink: "Besoin de réponses rapides ? Lisez la FAQ"
   },
   faqPage: {
@@ -133,7 +133,7 @@ export const fr: Dict = {
     q2: "Les prix sont-ils par personne ?", a2: "Les prix des circuits et forfaits sont par adulte, dans la devise affichée. Les enfants de 2 à 11 ans paient 70 % du tarif adulte, les bébés de moins de 2 ans voyagent gratuitement.",
     q3: "Quelle est la politique d'annulation ?", a3: "Annulation gratuite jusqu'à 48 h avant le départ. Dans les 48 h, 50 % est retenu. Certaines expériences privées ont des conditions plus strictes indiquées sur la page du circuit.",
     q4: "Proposez-vous des circuits privés ?", a4: "Oui — la plupart des circuits peuvent être privatisés moyennant un supplément. Utilisez le filtre « Privé » ou demandez un devis.",
-    q5: "Dans quelles langues les circuits sont-ils proposés ?", a5: "Anglais, arabe et français en standard, avec des langues locales comme le thaï, le japonais, l'italien et le turc sur certains circuits. Filtrez par langue du guide.",
+    q5: "Dans quelles langues les circuits sont-ils proposés ?", a5: "Anglais, arabe et français en standard, avec des guides thaïlandais sur certains circuits. Filtrez par langue du guide.",
     q6: "Le paiement est-il sécurisé ?", a6: "Cette plateforme est une démo et aucun paiement réel n'est traité. En production, les paiements passeraient par un prestataire conforme PCI et les données de carte n'atteindraient jamais nos serveurs.",
     q7: "Gérez-vous les régimes alimentaires ?", a7: "Souvent, oui. Prévenez-nous au paiement ou par e-mail — végétarien, vegan, sans gluten et allergies aux fruits à coque sont courants pour nos guides gourmands.",
     q8: "Réservez-vous les vols ?", a8: "Nous ne vendons pas de billets d'avion, mais les forfaits incluent les transferts aéroport et nous conseillons volontiers sur les itinéraires et les horaires.",
@@ -239,11 +239,11 @@ export const fr: Dict = {
     nav: "Navigation admin", welcome: "Bonjour, {name}", refresh: "Actualiser les données", exportDone: "CSV téléchargé.", settingsSaved: "Paramètres enregistrés."
   },
   footer: {
-    about: "Circuits en petit groupe et escapades privées dans 18 destinations, conçus par des gens qui y vivent.",
+    about: "Circuits en petit groupe et escapades privées en Thaïlande, conçus par des gens qui y vivent.",
     explore: "Explorer", company: "Entreprise", support: "Support", newsletter: "Carnet de voyage", rights: "Tous droits réservés.",
     terms: "Conditions générales", privacy: "Confidentialité", credits: "Crédits photo", faq: "FAQ", contact: "Contact", aboutUs: "À propos", careers: "Carrières (démo)",
-    paymentNote: "Plateforme démo · aucun paiement réel traité", madeWith: "Conçu avec soin à Dubaï", follow: "Nous suivre",
-    address: "Dubai Marina, EAU", hours: "Dim. – jeu., 9 h – 18 h", language: "Langue", currency: "Devise"
+    paymentNote: "Plateforme démo · aucun paiement réel traité", madeWith: "Conçu avec soin à Bangkok", follow: "Nous suivre",
+    address: "Bangkok, Thaïlande", hours: "Lun.–ven., 9 h – 18 h", language: "Langue", currency: "Devise"
   },
   legal: {
     termsTitle: "Conditions générales", termsUpdated: "Dernière mise à jour : 1er décembre 2026",
@@ -284,7 +284,7 @@ export const fr: Dict = {
   amenities: { spa: "Spa", pool: "Piscine", wifi: "Wi-Fi gratuit", breakfast: "Petit-déjeuner", gym: "Salle de sport", bar: "Bar", airport: "Transfert aéroport", butler: "Majordome", restaurant: "Restaurant", desert: "Vues sur le désert", wellness: "Bien-être", onsen: "Onsen", garden: "Jardin", diving: "Centre de plongée", ski: "Accès ski", fireplace: "Cheminée", rooftop: "Rooftop", hammam: "Hammam", boats: "Service de bateau", beach: "Accès plage", family: "Adapté aux familles" },
   styles: { culture: "Culture", beach: "Plage", luxury: "Luxe", adventure: "Aventure", family: "Famille", romantic: "Romantique", food: "Gastronomie", nature: "Nature", city: "Ville", heritage: "Patrimoine" },
   regions: { all: "Toutes les régions", asia: "Asie", europe: "Europe", "middle-east": "Moyen-Orient", africa: "Afrique", "indian-ocean": "Océan Indien" },
-  themes: { essence: "L'essentiel", luxury: "Escapade de luxe", romance: "Romance", adventure: "Aventure", culture: "Découverte culturelle", honeymoon: "Lune de miel", desert: "Escapade désert", heritage: "Voyage patrimoine" },
+  themes: { essence: "L'essentiel", luxury: "Escapade de luxe", romance: "Romance", adventure: "Aventure", culture: "Découverte culturelle", honeymoon: "Lune de miel", island: "Évasion insulaire", desert: "Escapade désert", heritage: "Voyage patrimoine" },
   languages: { en: "Anglais", ar: "Arabe", fr: "Français", th: "Thaï", ja: "Japonais", de: "Allemand", it: "Italien", tr: "Turc" },
   status: { pending: "En attente", awaiting: "Paiement attendu", confirmed: "Confirmée", cancelled: "Annulée", completed: "Terminée", refunded: "Remboursée" },
   roomTypes: { deluxe: "Chambre Deluxe", suite: "Suite", villa: "Villa", family: "Chambre familiale" },

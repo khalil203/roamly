@@ -3,13 +3,14 @@ import { L, addDays, img, iso } from "./helpers";
 import { tours } from "./tours";
 import { hotels } from "./hotels";
 import { packages } from "./packages";
+import { destinations } from "./destinations";
 import { calcPrice } from "../lib/pricing";
 
 export const settings: SiteSettings = {
   brandTagline: "Discover Beyond",
   supportEmail: "hello@roamly.travel",
-  phone: "+971 4 000 1234",
-  address: "Level 24, Marina Plaza, Dubai Marina, UAE",
+  phone: "+66 2 000 1234",
+  address: "Sukhumvit Soi 24, Bangkok, Thailand",
   defaultCurrency: "USD",
   demoMode: true,
   hiddenSections: []
@@ -49,7 +50,7 @@ export const customers: Customer[] = names.map((name, i) => ({
 export const DEMO_CUSTOMER = customers[0];
 export const DEMO_ADMIN = {
   id: "adm-001", name: "Amira Haddad", email: "admin@roamly.com", role: "admin" as const,
-  phone: "+971 50 000 1111", country: "UAE", avatarColor: "#E8AE45", createdAt: "2025-02-01T09:00:00.000Z",
+  phone: "+66 80 000 1111", country: "Thailand", avatarColor: "#E8AE45", createdAt: "2025-02-01T09:00:00.000Z",
   travelers: [], prefs: { lang: "ar" as const, currency: "USD" as const, notifications: true, marketing: false }
 };
 
@@ -76,25 +77,27 @@ const THEME_LABELS: Record<string, Loc> = {
   culture: L("Cultural Discovery", "اكتشاف ثقافي", "Découverte culturelle"),
   honeymoon: L("Honeymoon", "شهر العسل", "Lune de miel"),
   desert: L("Desert Journey", "رحلة صحراوية", "Voyage désert"),
-  heritage: L("Heritage Journey", "رحلة تراثية", "Voyage patrimonial")
+  heritage: L("Heritage Journey", "رحلة تراثية", "Voyage patrimonial"),
+  island: L("Island Escape", "هروب إلى الجزر", "Évasion insulaire")
+};
+
+const PACKAGE_TITLES: Record<string, Loc> = {
+  "thailand-essence": L("Thailand Essence", "جوهر تايلاند", "Essence de Thaïlande"),
+  "andaman-island-escape": L("Andaman Island Escape", "هروب جزر أندامان", "Évasion des îles Andaman"),
+  "thailand-honeymoon": L("Thailand Honeymoon", "شهر العسل في تايلاند", "Lune de miel en Thaïlande"),
+  "northern-thailand-journey": L("Northern Thailand Journey", "رحلة شمال تايلاند", "Voyage dans le Nord de la Thaïlande")
 };
 
 export function packageTitleLoc(pkg: (typeof packages)[number]): Loc {
-  const d = {
-    bangkok: L("Thailand", "تايلاند", "Thaïlande"),
-    dubai: L("Dubai", "دبي", "Dubaï"),
-    paris: L("Paris", "باريس", "Paris"),
-    zermatt: L("Swiss Alps", "جبال الألب السويسرية", "Alpes suisses"),
-    kyoto: L("Japan", "اليابان", "Japon"),
-    maldives: L("Maldives", "المالديف", "Maldives"),
-    marrakech: L("Morocco", "المغرب", "Maroc"),
-    alula: L("Saudi Arabia", "السعودية", "Arabie saoudite")
-  }[pkg.destinationId] || L("Journey", "رحلة", "Voyage");
+  const custom = PACKAGE_TITLES[pkg.slug];
+  if (custom) return custom;
+  const d = destinations.find((x) => x.id === pkg.destinationId);
   const theme = THEME_LABELS[pkg.theme] || L("Journey", "رحلة", "Voyage");
+  const place = d ? d.name : L("Thailand", "تايلاند", "Thaïlande");
   return {
-    en: `${d.en} ${theme.en}`,
-    ar: `${theme.ar} في ${d.ar}`,
-    fr: `${d.fr} · ${theme.fr}`
+    en: `${place.en} ${theme.en}`,
+    ar: `${theme.ar} في ${place.ar}`,
+    fr: `${place.fr} · ${theme.fr}`
   };
 }
 

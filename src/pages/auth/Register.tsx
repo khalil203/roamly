@@ -40,7 +40,7 @@ export default function Register() {
           <div>
             <label className="label" htmlFor="country">{t.auth.country}</label>
             <select id="country" value={form.country} onChange={(e) => set("country", e.target.value)} className="input">
-              {["UAE", "Saudi Arabia", "Qatar", "Lebanon", "Morocco", "France", "UK", "Egypt", "Germany", "Italy"].map((c) => <option key={c}>{c}</option>)}
+              {["Thailand", "UAE", "Saudi Arabia", "Qatar", "Lebanon", "Morocco", "France", "UK", "Egypt", "Germany", "Italy"].map((c) => <option key={c}>{c}</option>)}
             </select>
           </div>
         </div>
