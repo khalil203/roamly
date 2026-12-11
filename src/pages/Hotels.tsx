@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { useSearchParams } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { Search, SlidersHorizontal, Building2 } from "lucide-react";
 import { useApp } from "../store/AppContext";
 import { hotels } from "../data/hotels";
@@ -102,7 +102,7 @@ export default function Hotels() {
               <h3 className="text-xl font-bold text-white">{t.contactPage.formTitle}</h3>
               <p className="mt-1 text-sm text-white/60">{t.contactPage.subtitle}</p>
             </div>
-            <a href="/contact" className="btn-gold shrink-0">{t.nav.contact}</a>
+            <Link to="/contact" className="btn-gold shrink-0">{t.nav.contact}</Link>
           </div>
         </div>
       </div>

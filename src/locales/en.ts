@@ -289,6 +289,25 @@ export const en = {
   score: { excellent: "Excellent", veryGood: "Very good", good: "Good" },
   extras: { privateGuide: "Private guide", airportTransfer: "Airport transfer", photoPackage: "Photo package", travelInsurance: "Travel insurance", cookingClass: "Cooking class" },
   months: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+  install: {
+    cta: "Get the app", title: "ROAMLY in your pocket", devices: "iOS · Android · Desktop",
+    subtitle: "Install ROAMLY for a full-screen, app-like experience — with your trips available even when the signal drops.",
+    installed: "ROAMLY is installed on this device.", installNow: "Install now", notNow: "Not now",
+    iosTitle: "iPhone & iPad",
+    iosStep1: "Open this page in Safari.", iosStep2: "Tap the Share button in the toolbar.",
+    iosStep3: "Choose “Add to Home Screen”, then tap Add.",
+    androidTitle: "Android",
+    androidStep1: "Open this page in your browser — Chrome, Firefox or Samsung Internet.", androidStep2: "Tap the browser menu (⋮).",
+    androidStep3: "Choose “Install app” or “Add to Home screen”.",
+    desktopTitle: "Windows, Mac & Linux",
+    desktopStep1: "Use Chrome, Edge, Brave or another Chromium browser.", desktopStep2: "Click the install icon in the address bar.",
+    desktopStep3: "Confirm Install — ROAMLY opens in its own window.",
+    offlineTitle: "Works offline",
+    offlineText: "Visited pages, your wishlist and bookings stay available without a connection. New content syncs when you are back online.",
+    note: "No app store, no download fees — the app installs straight from your browser.",
+    promptTitle: "Install ROAMLY", promptText: "Add ROAMLY to your home screen for faster access and offline browsing.",
+    hint: "Your browser will show its own install prompt. If not, use the steps above."
+  },
   settings: { appearance: "Appearance", reset: "Reset demo data", resetNote: "Clears wishlist, bookings and account changes." }
 };
 

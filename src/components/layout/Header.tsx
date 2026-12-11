@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, NavLink, useLocation, useNavigate } from "react-router-dom";
 import {
-  ChevronDown, Globe, Heart, Menu, Search, UserRound, X, Wallet, LogOut, LayoutDashboard,
+  ChevronDown, Globe, Heart, Download, Menu, Search, UserRound, X, Wallet, LogOut, LayoutDashboard,
   CalendarDays, MapPin, Check, Sparkles
 } from "lucide-react";
 import { useApp } from "../../store/AppContext";
@@ -122,6 +122,11 @@ export default function Header() {
               )}
             </div>
 
+            <Link to="/install" aria-label={t.install.cta} title={t.install.cta}
+              className="hidden h-9 w-9 items-center justify-center rounded-full text-navy/70 transition hover:bg-navy/5 hover:text-navy sm:flex">
+              <Download size={18} />
+            </Link>
+
             <Link to="/account?tab=wishlist" aria-label={t.nav.wishlist}
               className="relative flex h-9 w-9 items-center justify-center rounded-full text-navy/70 transition hover:bg-navy/5 hover:text-navy">
               <Heart size={18} />
@@ -189,6 +194,7 @@ export default function Header() {
                     className={`chip ${currency === c ? "chip-active" : ""}`}>{c}</button>
                 ))}
               </div>
+              <Link to="/install" onClick={() => setOpen(null)} className="btn-gold btn-sm mt-2 w-full"><Download size={14} /> {t.install.cta}</Link>
               <div className="mt-2 grid grid-cols-2 gap-2">
                 {user ? (
                   <>

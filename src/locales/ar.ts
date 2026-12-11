@@ -292,5 +292,24 @@ export const ar: Dict = {
   score: { excellent: "ممتاز", veryGood: "جيد جدًا", good: "جيد" },
   extras: { privateGuide: "مرشد خاص", airportTransfer: "تنقل من المطار", photoPackage: "باقة تصوير", travelInsurance: "تأمين السفر", cookingClass: "حصة طبخ" },
   months: ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"],
+  install: {
+    cta: "حمّل التطبيق", title: "ROAMLY في جيبك", devices: "آيفون · أندرويد · سطح المكتب",
+    subtitle: "ثبّت ROAMLY لتجربة تطبيق بشاشة كاملة — مع بقاء رحلاتك متاحة حتى عند انقطاع الشبكة.",
+    installed: "ROAMLY مثبّت على هذا الجهاز.", installNow: "ثبّت الآن", notNow: "ليس الآن",
+    iosTitle: "آيفون وآيباد",
+    iosStep1: "افتح هذه الصفحة في متصفح Safari.", iosStep2: "اضغط زر المشاركة في الشريط.",
+    iosStep3: "اختر «إضافة إلى الشاشة الرئيسية» ثم اضغط إضافة.",
+    androidTitle: "أندرويد",
+    androidStep1: "افتح هذه الصفحة في متصفحك — Chrome أو Firefox أو Samsung Internet.", androidStep2: "اضغط قائمة المتصفح (⋮).",
+    androidStep3: "اختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».",
+    desktopTitle: "ويندوز وماك ولينكس",
+    desktopStep1: "استخدم Chrome أو Edge أو Brave أو أي متصفح Chromium.", desktopStep2: "اضغط أيقونة التثبيت في شريط العنوان.",
+    desktopStep3: "أكّد التثبيت — يفتح ROAMLY في نافذة مستقلة.",
+    offlineTitle: "يعمل دون إنترنت",
+    offlineText: "تبقى الصفحات التي زرتها وقائمة أمنياتك وحجوزاتك متاحة دون اتصال، وتتزامن عند عودتك للشبكة.",
+    note: "بدون متجر تطبيقات أو رسوم تحميل — يُثبّت التطبيق من متصفحك مباشرة.",
+    promptTitle: "ثبّت ROAMLY", promptText: "أضف ROAMLY إلى شاشتك الرئيسية لوصول أسرع وتصفح دون اتصال.",
+    hint: "سيعرض متصفحك نافذة تثبيت خاصة به. إن لم تظهر، استخدم الخطوات أعلاه."
+  },
   settings: { appearance: "المظهر", reset: "إعادة تعيين البيانات", resetNote: "يمسح المفضلة والحجوزات وتغييرات الحساب." }
 };

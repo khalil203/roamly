@@ -241,3 +241,32 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* ---------- Cross-browser & mobile hardening ---------- */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+body {
+  -webkit-tap-highlight-color: transparent;
+}
+footer {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+input[type="date"],
+input[type="datetime-local"],
+input[type="time"] {
+  min-width: 0;
+  max-width: 100%;
+}
+@supports not (min-height: 100dvh) {
+  .min-h-dvh { min-height: 100vh; }
+}
+@media (max-width: 640px) {
+  .input,
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+}

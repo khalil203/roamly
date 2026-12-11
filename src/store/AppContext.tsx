@@ -204,7 +204,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
   }, []);
 
   const resetAll = useCallback(() => {
-    localStorage.removeItem(STORAGE_KEY);
+    try { localStorage.removeItem(STORAGE_KEY); } catch { /* storage blocked */ }
     setLangState("ar");
     setCurrencyState("USD");
     setWishlist([]);

@@ -292,5 +292,24 @@ export const fr: Dict = {
   score: { excellent: "Excellent", veryGood: "Très bien", good: "Bien" },
   extras: { privateGuide: "Guide privé", airportTransfer: "Transfert aéroport", photoPackage: "Pack photo", travelInsurance: "Assurance voyage", cookingClass: "Cours de cuisine" },
   months: ["Janvier", "Février", "Mars", "Avril", "Mai", "Juin", "Juillet", "Août", "Septembre", "Octobre", "Novembre", "Décembre"],
+  install: {
+    cta: "Installer l’app", title: "ROAMLY dans votre poche", devices: "iOS · Android · Bureau",
+    subtitle: "Installez ROAMLY pour une expérience plein écran, avec vos voyages disponibles même hors connexion.",
+    installed: "ROAMLY est installé sur cet appareil.", installNow: "Installer", notNow: "Plus tard",
+    iosTitle: "iPhone et iPad",
+    iosStep1: "Ouvrez cette page dans Safari.", iosStep2: "Touchez le bouton Partager.",
+    iosStep3: "Choisissez « Sur l’écran d’accueil », puis Ajouter.",
+    androidTitle: "Android",
+    androidStep1: "Ouvrez cette page dans votre navigateur — Chrome, Firefox ou Samsung Internet.", androidStep2: "Touchez le menu du navigateur (⋮).",
+    androidStep3: "Choisissez « Installer l’application » ou « Ajouter à l’écran d’accueil ».",
+    desktopTitle: "Windows, Mac et Linux",
+    desktopStep1: "Utilisez Chrome, Edge, Brave ou un autre navigateur Chromium.", desktopStep2: "Cliquez sur l’icône d’installation dans la barre d’adresse.",
+    desktopStep3: "Confirmez : ROAMLY s’ouvre dans sa propre fenêtre.",
+    offlineTitle: "Fonctionne hors ligne",
+    offlineText: "Les pages déjà visitées, vos favoris et vos réservations restent accessibles sans connexion. Le contenu se synchronise au retour du réseau.",
+    note: "Sans magasin d’applications ni frais : l’application s’installe directement depuis votre navigateur.",
+    promptTitle: "Installer ROAMLY", promptText: "Ajoutez ROAMLY à votre écran d’accueil pour un accès plus rapide et la consultation hors ligne.",
+    hint: "Votre navigateur affichera sa propre fenêtre d’installation. Sinon, suivez les étapes ci-dessus."
+  },
   settings: { appearance: "Apparence", reset: "Réinitialiser les données", resetNote: "Efface favoris, réservations et modifications du compte." }
 };

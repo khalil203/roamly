@@ -17,6 +17,7 @@ import FAQ from "./pages/FAQ";
 import Terms from "./pages/Terms";
 import Privacy from "./pages/Privacy";
 import Credits from "./pages/Credits";
+import Install from "./pages/Install";
 import Account from "./pages/Account";
 import Checkout from "./pages/Checkout";
 import Confirmation from "./pages/Confirmation";
@@ -69,6 +70,7 @@ export default function App() {
         <Route path="terms" element={<Terms />} />
         <Route path="privacy" element={<Privacy />} />
         <Route path="credits" element={<Credits />} />
+        <Route path="install" element={<Install />} />
         <Route path="login" element={<Login />} />
         <Route path="register" element={<Register />} />
         <Route path="forgot-password" element={<Forgot />} />

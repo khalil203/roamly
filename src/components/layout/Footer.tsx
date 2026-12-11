@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, Camera, MessageCircle, Play, MapPin, Mail, Phone, ShieldCheck } from "lucide-react";
+import { ArrowRight, Camera, Download, MessageCircle, Play, MapPin, Mail, Phone, ShieldCheck } from "lucide-react";
 import { useApp } from "../../store/AppContext";
 import { LANG_META } from "../../i18n";
 import type { Lang } from "../../types";
@@ -93,6 +93,7 @@ export default function Footer() {
           </div>
           <div className="flex flex-wrap items-center gap-4 text-[11px] text-white/45">
             <span className="inline-flex items-center gap-1.5 rounded-full border border-white/10 px-3 py-1.5"><ShieldCheck size={13} className="text-gold" /> {t.footer.paymentNote}</span>
+            <Link to="/install" className="inline-flex items-center gap-1.5 rounded-full border border-gold/40 bg-gold/10 px-3 py-1.5 font-bold text-gold transition hover:bg-gold hover:text-navy"><Download size={13} /> {t.install.cta}</Link>
             <div className="flex gap-1.5">
               {LANG_META.map((l) => (
                 <button key={l.code} type="button" onClick={() => setLang(l.code as Lang)}

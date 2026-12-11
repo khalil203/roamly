@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import { Link } from "react-router-dom";
 import { Search, MapPin, Compass } from "lucide-react";
 import { useApp } from "../store/AppContext";
 import { destinations } from "../data/destinations";
@@ -95,13 +96,13 @@ export default function Destinations() {
                 const x = ((d.coords[1] + 180) / 360) * 100;
                 const y = ((90 - d.coords[0]) / 180) * 100;
                 return (
-                  <a key={d.id} href={`/destinations/${d.id}`} title={pick(d.name, lang)}
+                  <Link key={d.id} to={`/destinations/${d.id}`} title={pick(d.name, lang)}
                     className="group absolute -translate-x-1/2 -translate-y-1/2" style={{ left: `${x}%`, top: `${y}%` }}>
                     <span className="block h-2.5 w-2.5 rounded-full bg-gold shadow-[0_0_0_4px_rgba(232,174,69,0.2)] transition group-hover:scale-150" />
                     <span className="pointer-events-none absolute start-1/2 top-4 -translate-x-1/2 whitespace-nowrap rounded-md bg-white px-2 py-1 text-[10px] font-bold text-navy opacity-0 transition group-hover:opacity-100">
                       {pick(d.name, lang)}
                     </span>
-                  </a>
+                  </Link>
                 );
               })}
             </div>
