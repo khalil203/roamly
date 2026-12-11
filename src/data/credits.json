@@ -1,0 +1,263 @@
+[
+  {
+    "slug": "chiang-mai",
+    "name": "Chiang Mai",
+    "file": "/images/dest/chiang-mai.webp",
+    "artist": "Starfizzure",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AChiang_Mai_from_Wat_Phra_That_Doi_Suthep%2C_January_2025.jpg",
+    "source": "File:Chiang Mai from Wat Phra That Doi Suthep, January 2025.jpg"
+  },
+  {
+    "slug": "bangkok",
+    "name": "Bangkok",
+    "file": "/images/dest/bangkok.webp",
+    "artist": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ATemplo_Wat_Arun%2C_Bangkok%2C_Tailandia%2C_2013-08-22%2C_DD_30.jpg",
+    "source": "File:Templo Wat Arun, Bangkok, Tailandia, 2013-08-22, DD 30.jpg"
+  },
+  {
+    "slug": "krabi",
+    "name": "Krabi",
+    "file": "/images/dest/krabi.webp",
+    "artist": "Christophe95",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ARai_Leh_Bay.jpg",
+    "source": "File:Rai Leh Bay.jpg"
+  },
+  {
+    "slug": "phuket",
+    "name": "Phuket",
+    "file": "/images/dest/phuket.webp",
+    "artist": "This photo was taken by Anton Zelenov.\nPlease credit this with : Photo : Anton Zelenov in the immediate vicinity of the image.\nIf you use one of my photos, please email me (account needed) or leave me a short message on my discussion page.\nIt would be greatly appreciated.\nDo not copy this image illegally by ignoring the terms of the license below, as it is not in the public domain.\n\nIf you would like special permission to use, license, or purchase the image please contact me to negotiate terms.",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABanana_beach_Phuket_2017_-_01.jpg",
+    "source": "File:Banana beach Phuket 2017 - 01.jpg"
+  },
+  {
+    "slug": "paris",
+    "name": "Paris",
+    "file": "/images/dest/paris.webp",
+    "artist": "Pierre Blaché from Paris, France",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AEiffel_Tower%2C_Paris_12_June_2023.jpg",
+    "source": "File:Eiffel Tower, Paris 12 June 2023.jpg"
+  },
+  {
+    "slug": "nice",
+    "name": "Nice",
+    "file": "/images/dest/nice.webp",
+    "artist": "Txllxt TxllxT",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ANice_-_Promenade_des_Anglais_-_View_ESE.jpg",
+    "source": "File:Nice - Promenade des Anglais - View ESE.jpg"
+  },
+  {
+    "slug": "dubai",
+    "name": "Dubai",
+    "file": "/images/dest/dubai.webp",
+    "artist": "imran shahabuddin",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABurj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg",
+    "source": "File:Burj Khalifa (worlds tallest building) and the Dubai skyline (25781049892).jpg"
+  },
+  {
+    "slug": "lyon",
+    "name": "Lyon",
+    "file": "/images/dest/lyon.webp",
+    "artist": "Maurice Scève",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File%3ALa_Sa%C3%B4ne_dans_le_vieux_Lyon_%C3%A0_la_Renaissance.jpg",
+    "source": "File:La Saône dans le vieux Lyon à la Renaissance.jpg"
+  },
+  {
+    "slug": "riyadh",
+    "name": "Riyadh",
+    "file": "/images/dest/riyadh.webp",
+    "artist": "Peter from Riyadh, Saudi Arabia",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABahrain_Fort_8.jpg",
+    "source": "File:Bahrain Fort 8.jpg"
+  },
+  {
+    "slug": "abu-dhabi",
+    "name": "Abu Dhabi",
+    "file": "/images/dest/abu-dhabi.webp",
+    "artist": "Guilhem Vellut from Annecy, France",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASheikh_Zayed_Grand_Mosque_%40_Abu_Dhabi_%2815856602738%29.jpg",
+    "source": "File:Sheikh Zayed Grand Mosque @ Abu Dhabi (15856602738).jpg"
+  },
+  {
+    "slug": "kyoto",
+    "name": "Kyoto",
+    "file": "/images/dest/kyoto.webp",
+    "artist": "DXR",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AShariden%2C_Kinkaku-ji%2C_Kyoto%2C_East_View_20130811_1.jpg",
+    "source": "File:Shariden, Kinkaku-ji, Kyoto, East View 20130811 1.jpg"
+  },
+  {
+    "slug": "alula",
+    "name": "AlUla",
+    "file": "/images/dest/alula.webp",
+    "artist": "Uhooep",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AFace_rock_at_Hegra%2C_Saudi_Arabia.jpg",
+    "source": "File:Face rock at Hegra, Saudi Arabia.jpg"
+  },
+  {
+    "slug": "maldives",
+    "name": "Maldives",
+    "file": "/images/dest/maldives.webp",
+    "artist": "Matheenfaiz",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAnantara_Kihavah_-_Aerial_Hero_Shot_2024.jpg",
+    "source": "File:Anantara Kihavah - Aerial Hero Shot 2024.jpg"
+  },
+  {
+    "slug": "zermatt",
+    "name": "Zermatt",
+    "file": "/images/dest/zermatt.webp",
+    "artist": "Roy Egloff",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACH.VS.Zermatt_2021-10-17_Matterhorn_8726.jpg",
+    "source": "File:CH.VS.Zermatt 2021-10-17 Matterhorn 8726.jpg"
+  },
+  {
+    "slug": "marrakech",
+    "name": "Marrakech",
+    "file": "/images/dest/marrakech.webp",
+    "artist": "Petar Milošević",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADrawing_a_henna%2C_Jemaa_el-Fnaa%2C_Marrakesh_%28%D9%88%D8%B4%D9%85_%D8%A7%D9%84%D8%AD%D9%86%D8%A7%D8%A1%D8%8C_%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D9%81%D9%86%D8%A7%D8%8C_%D9%85%D8%B1%D8%A7%D9%83%D8%B4%29.jpg",
+    "source": "File:Drawing a henna, Jemaa el-Fnaa, Marrakesh (وشم الحناء، جامع الفنا، مراكش).jpg"
+  },
+  {
+    "slug": "amalfi",
+    "name": "Amalfi Coast",
+    "file": "/images/dest/amalfi.webp",
+    "artist": "Wiki.Bianco",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAmalfi_Coast_%28Positano%29.jpg",
+    "source": "File:Amalfi Coast (Positano).jpg"
+  },
+  {
+    "slug": "the-siam",
+    "name": "The Siam Bangkok",
+    "file": "/images/hotels/the-siam.webp",
+    "artist": "Richard Halliburton",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File%3AThe_royal_road_to_romance_%28IA_royalroadtoroman00hall%29.djvu",
+    "source": "File:The royal road to romance (IA royalroadtoroman00hall).djvu"
+  },
+  {
+    "slug": "istanbul",
+    "name": "Istanbul",
+    "file": "/images/dest/istanbul.webp",
+    "artist": "Photograph: Myrabella",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADeesis_mosaic_Hagia_Sophia.jpg",
+    "source": "File:Deesis mosaic Hagia Sophia.jpg"
+  },
+  {
+    "slug": "burj-al-arab",
+    "name": "Burj Al Arab",
+    "file": "/images/hotels/burj-al-arab.webp",
+    "artist": "Ank Kumar",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABurj_Al_Arab_Hotel%2C_Dubai%2C_UAE_%28Ank_Kumar%2C_Infosys%29_07.jpg",
+    "source": "File:Burj Al Arab Hotel, Dubai, UAE (Ank Kumar, Infosys) 07.jpg"
+  },
+  {
+    "slug": "habitas-alula",
+    "name": "Habitas AlUla",
+    "file": "/images/hotels/habitas-alula.webp",
+    "artist": "",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File%3APopular_Science_Monthly_Volume_93_Part_1.djvu",
+    "source": "File:Popular Science Monthly Volume 93 Part 1.djvu"
+  },
+  {
+    "slug": "ryokan-kyoto",
+    "name": "Ryokan Kyoto",
+    "file": "/images/hotels/ryokan-kyoto.webp",
+    "artist": "Maarten Heerlien from Voorschoten, The Netherlands",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AInner_window_of_my_room_at_Toshiharu_Ryokan_%2848885679437%29.jpg",
+    "source": "File:Inner window of my room at Toshiharu Ryokan (48885679437).jpg"
+  },
+  {
+    "slug": "qasr-al-sarab",
+    "name": "Qasr Al Sarab",
+    "file": "/images/hotels/qasr-al-sarab.webp",
+    "artist": "Srk60",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASunset_sky_in_the_Rub_Al_Khali_desert.jpg",
+    "source": "File:Sunset sky in the Rub Al Khali desert.jpg"
+  },
+  {
+    "slug": "soneva-jani",
+    "name": "Soneva Jani Maldives",
+    "file": "/images/hotels/soneva-jani.webp",
+    "artist": "Martin Falbisoner",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADiamonds_Thudufushi_Beach_and_Water_Villas%2C_May_2017_-04.jpg",
+    "source": "File:Diamonds Thudufushi Beach and Water Villas, May 2017 -04.jpg"
+  },
+  {
+    "slug": "hotel-amalfi",
+    "name": "Hotel Amalfi",
+    "file": "/images/hotels/hotel-amalfi.webp",
+    "artist": "Fredrika Bremer (Mary Howitt, translator)",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File%3ALife_in_the_Old_World_-_Vol._II.djvu",
+    "source": "File:Life in the Old World - Vol. II.djvu"
+  },
+  {
+    "slug": "riad-marrakech",
+    "name": "Riad Marrakech",
+    "file": "/images/hotels/riad-marrakech.webp",
+    "artist": "calflier001",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ARIAD_LALLA_KHITI_MARRAKECH_MOROCCO_APRIL_2013_%288713893422%29.jpg",
+    "source": "File:RIAD LALLA KHITI MARRAKECH MOROCCO APRIL 2013 (8713893422).jpg"
+  },
+  {
+    "slug": "hero",
+    "name": "Thailand islands",
+    "file": "/images/hero.webp",
+    "artist": "Kris Martyn",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMonkey_Bay.jpg",
+    "source": "File:Monkey Bay.jpg"
+  },
+  {
+    "slug": "jeddah",
+    "file": "/images/dest/jeddah.webp",
+    "artist": "Unknown authorUnknown author",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AJeddah_Waterfront%2C_Western_Saudi_Arabia_%282026%29.jpg",
+    "source": "File:Jeddah Waterfront, Western Saudi Arabia (2026).jpg",
+    "name": "Jeddah"
+  },
+  {
+    "slug": "chalet-zermatt",
+    "file": "/images/hotels/chalet-zermatt.webp",
+    "artist": "Andrew Bossi",
+    "license": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File%3A3694_-_Zermatt_-_View_from_Hotel_Bahnhof.JPG",
+    "source": "File:3694 - Zermatt - View from Hotel Bahnhof.JPG",
+    "name": "Chalet Zermatt"
+  },
+  {
+    "slug": "istanbul-palace",
+    "file": "/images/hotels/istanbul-palace.webp",
+    "artist": "Moonik",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAhmet_Rasim_Pa%C5%9Fa_Yal%C4%B1s%C4%B1_%28A%27ija_Hotel%29_on_the_Bosphorus%2C_Turkey_001.jpg",
+    "source": "File:Ahmet Rasim Paşa Yalısı (A'ija Hotel) on the Bosphorus, Turkey 001.jpg",
+    "name": "Istanbul Palace Hotel"
+  }
+]

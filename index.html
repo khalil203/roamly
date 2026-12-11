@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0B2239" />
+    <meta name="description" content="ROAMLY — small-group tours, private escapes and handpicked hotels across 18 destinations. A multilingual demo travel platform in Arabic, French and English." />
+    <meta property="og:title" content="ROAMLY — Discover Beyond" />
+    <meta property="og:description" content="Small-group journeys and private escapes across 18 destinations." />
+    <meta property="og:image" content="%BASE_URL%og-image.jpg" />
+    <meta property="og:type" content="website" />
+    <title>ROAMLY — Discover Beyond</title>
+    <script>
+      (function (l) {
+        if (l.search[1] === "/") {
+          var decoded = l.search.slice(1).split("&").map(function (s) {
+            return s.replace(/~and~/g, "&");
+          }).join("?");
+          window.history.replaceState(null, null, l.pathname.slice(0, -1) + decoded + l.hash);
+        }
+      })(window.location);
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
